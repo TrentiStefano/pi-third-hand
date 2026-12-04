@@ -1,0 +1,32 @@
+{
+  "name": "pi-third-hand",
+  "version": "0.6.0",
+  "description": "Windows computer use for Pi. Launch and test desktop apps with background UI Automation and a visible control border.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "pi-package",
+    "computer use",
+    "computer-use",
+    "windows",
+    "desktop-automation",
+    "ui-automation",
+    "accessibility",
+    "gui-testing",
+    "wpf",
+    "winforms",
+    "flutter"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TrentiStefano/pi-third-hand.git"
+  },
+  "homepage": "https://github.com/TrentiStefano/pi-third-hand#readme",
+  "bugs": "https://github.com/TrentiStefano/pi-third-hand/issues",
+  "engines": { "node": ">=22.19.0" },
+  "os": ["win32"],
+  "files": ["src/", "CHANGELOG.md"],
+  "pi": { "extensions": ["./src/index.js"] },
+  "publishConfig": { "access": "public" },
+  "scripts": { "test": "node --test --test-concurrency=1 --test-timeout=45000 test/*.test.mjs" }
+}
